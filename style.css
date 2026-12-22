@@ -1,0 +1,36 @@
+:root{--bg:#090608;--red:#c52c49;--cream:#f3e7df;--muted:#b9a6a0}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 30%,#291018 0%,#110a0e 42%,#080608 78%);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+.grain{position:fixed;inset:0;pointer-events:none;opacity:.08;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+.page{width:min(100% - 36px,850px);margin:auto;text-align:center;position:relative;z-index:1;padding:42px 0 24px}
+.eyebrow{font-size:9px;letter-spacing:.34em;color:#d69aa0;display:flex;align-items:center;justify-content:center;gap:13px}
+.eyebrow span{height:1px;width:25px;background:#8e3a4b}
+.hero{padding-top:54px}
+.intro{font-size:12px;letter-spacing:.08em;color:#bda9a5;font-weight:300}
+h1{font:500 clamp(54px,10vw,88px)/1 'Cormorant Garamond',serif;margin:14px 0 12px;letter-spacing:-.035em}
+h1 em{color:#e9a0a6;font-weight:500}
+.heart{font:18px 'DM Sans';color:#d64b62;vertical-align:top;margin-left:9px}
+.subtitle{max-width:420px;margin:0 auto;color:#c1afaa;font-size:13px;line-height:1.8;font-weight:300}
+.bouquet{width:min(100%,510px);margin:6px auto -5px;position:relative;animation:float 5s ease-in-out infinite}
+.bouquet svg{width:100%;height:auto;filter:drop-shadow(0 22px 28px #0009)}
+.glow{position:absolute;width:65%;height:55%;left:17%;top:20%;background:#b51c3b;filter:blur(75px);opacity:.15;border-radius:50%}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.signature{font:italic 22px 'Cormorant Garamond',serif;color:#d7b4ad;margin-top:-5px}
+.signature span{color:#d34b62}
+.open-btn{margin-top:28px;border:1px solid #8d4655;background:linear-gradient(135deg,#6f172d,#3a101d);color:#f8e9e3;padding:15px 24px;border-radius:2px;font:11px 'DM Sans';letter-spacing:.1em;cursor:pointer;transition:.25s;box-shadow:0 8px 30px #0005}
+.open-btn:hover{transform:translateY(-3px);border-color:#e49aa4;box-shadow:0 12px 35px #9d244333}
+.open-btn span{margin-left:15px;color:#ef9ca6}
+.letter{max-width:570px;margin:72px auto 20px;padding:35px 34px 30px;border:1px solid #61303b;background:linear-gradient(145deg,#1b0d13eF,#10090dF2);opacity:0;transform:translateY(18px);max-height:0;overflow:hidden;transition:opacity .7s,transform .7s,max-height .9s,padding .5s}
+.letter.show{opacity:1;transform:translateY(0);max-height:650px}
+.letter-line{height:1px;width:42px;background:#b84a60;margin:0 auto 22px}
+.letter-kicker{font-size:9px;letter-spacing:.3em;color:#c87b86}
+h2{font:500 36px 'Cormorant Garamond',serif;margin:12px 0 18px;color:#f1d9d0}
+.message{font:300 15px/2 'DM Sans',sans-serif;color:#cbbab4}
+.forever{font:italic 22px 'Cormorant Garamond',serif;color:#e7a3a8;margin:25px 0 28px}
+.letter-end{font-size:8px;letter-spacing:.24em;color:#94616a}
+footer{margin-top:65px;color:#806c6b;font-size:9px;letter-spacing:.13em}
+footer span{color:#bb4358}
+.petal{position:fixed;top:-25px;z-index:0;color:#b83d55;pointer-events:none;animation:fall linear forwards;opacity:.7}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(560deg);opacity:0}}
+@media(max-width:520px){.page{padding-top:32px}.hero{padding-top:42px}.bouquet{margin-top:14px}.letter{padding:28px 21px}.message{font-size:14px}.eyebrow{letter-spacing:.22em}}
