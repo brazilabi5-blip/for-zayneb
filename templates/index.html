@@ -9,6 +9,29 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<style>
+.bouquet-photo {
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 25px rgba(255, 100, 150, 0.25));
+  animation: bouquetAppear 1.5s ease both;
+}
+
+@keyframes bouquetAppear {
+  from {
+    opacity: 0;
+    transform: translateY(25px) scale(.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+</style>
 </head>
 <body>
   <div class="grain"></div>
@@ -20,65 +43,12 @@
       <h1>Dear <em>Zayneb</em><span class="heart">♥</span></h1>
       <p class="subtitle">A bouquet for you, because some flowers deserve to be more than just flowers.</p>
       <div class="bouquet" aria-label="Illustration of a bouquet of red roses">
-        <div class="glow"></div>
-        <svg viewBox="0 0 520 440" role="img" aria-label="A bouquet of elegant red roses">
-          <defs>
-            <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#ff7b83"/><stop offset=".48" stop-color="#c51e3a"/><stop offset="1" stop-color="#5d071c"/>
-            </linearGradient>
-            <linearGradient id="leaf" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#668b60"/><stop offset="1" stop-color="#142d22"/>
-            </linearGradient>
-            <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0" stop-color="#d9b9a9"/><stop offset="1" stop-color="#79544e"/>
-            </linearGradient>
-          </defs>
-          <!-- stems -->
-          <g stroke="#35583c" stroke-width="5" fill="none" stroke-linecap="round">
-            <path d="M260 385 Q245 255 140 100"/><path d="M260 385 Q260 250 260 72"/>
-            <path d="M260 385 Q280 245 380 105"/><path d="M260 385 Q220 260 205 145"/>
-            <path d="M260 385 Q310 260 320 145"/>
-          </g>
-          <!-- leaves -->
-          <g fill="url(#leaf)">
-            <path d="M204 265 Q135 225 125 175 Q190 185 215 245 Q170 220 204 265Z"/>
-            <path d="M300 275 Q365 220 400 190 Q390 255 310 292 Q350 245 300 275Z"/>
-            <path d="M232 315 Q165 300 145 270 Q205 260 245 305Z"/>
-            <path d="M285 325 Q350 290 380 300 Q340 350 280 342Z"/>
-            <path d="M252 220 Q205 185 205 155 Q260 165 265 215Z"/>
-          </g>
-          <!-- rose heads -->
-          <g>
-            <g transform="translate(140 103) scale(.82)">
-              <circle r="43" fill="url(#petal)"/><path d="M-31 -7 Q-37 -42 0 -40 Q35 -38 29 -8 Q16 8 0 -4 Q-15 12 -31 -7Z" fill="#f35b69"/>
-              <path d="M-23 17 Q-6 -5 12 12 Q30 31 4 39 Q-25 38 -23 17Z" fill="#8f0c2a"/>
-              <path d="M-15 -20 Q0 -35 18 -18 Q28 -2 8 8 Q-10 5 -15 -20Z" fill="#ff9a9b"/>
-            </g>
-            <g transform="translate(260 72) scale(1.04)">
-              <circle r="48" fill="url(#petal)"/><path d="M-34 -9 Q-42 -47 0 -44 Q39 -43 33 -7 Q18 13 0 -5 Q-18 15 -34 -9Z" fill="#f65c70"/>
-              <path d="M-24 18 Q-5 -7 15 13 Q34 35 5 44 Q-27 42 -24 18Z" fill="#850b28"/>
-              <path d="M-17 -22 Q0 -39 20 -19 Q30 -1 9 10 Q-12 7 -17 -22Z" fill="#ff9b9f"/>
-            </g>
-            <g transform="translate(380 108) scale(.83)">
-              <circle r="43" fill="url(#petal)"/><path d="M-31 -7 Q-37 -42 0 -40 Q35 -38 29 -8 Q16 8 0 -4 Q-15 12 -31 -7Z" fill="#f35b69"/>
-              <path d="M-23 17 Q-6 -5 12 12 Q30 31 4 39 Q-25 38 -23 17Z" fill="#8f0c2a"/>
-              <path d="M-15 -20 Q0 -35 18 -18 Q28 -2 8 8 Q-10 5 -15 -20Z" fill="#ff9a9b"/>
-            </g>
-            <g transform="translate(205 151) scale(.64)">
-              <circle r="42" fill="url(#petal)"/><path d="M-31 -7 Q-37 -42 0 -40 Q35 -38 29 -8 Q16 8 0 -4 Q-15 12 -31 -7Z" fill="#f35b69"/>
-              <path d="M-23 17 Q-6 -5 12 12 Q30 31 4 39 Q-25 38 -23 17Z" fill="#8f0c2a"/>
-            </g>
-            <g transform="translate(320 151) scale(.64)">
-              <circle r="42" fill="url(#petal)"/><path d="M-31 -7 Q-37 -42 0 -40 Q35 -38 29 -8 Q16 8 0 -4 Q-15 12 -31 -7Z" fill="#f35b69"/>
-              <path d="M-23 17 Q-6 -5 12 12 Q30 31 4 39 Q-25 38 -23 17Z" fill="#8f0c2a"/>
-            </g>
-          </g>
-          <!-- wrapping -->
-          <path d="M140 225 Q255 270 380 225 L320 410 Q260 432 200 410Z" fill="url(#paper)" opacity=".88"/>
-          <path d="M140 225 Q250 295 380 225" fill="none" stroke="#f0d3c5" stroke-width="3" opacity=".8"/>
-          <path d="M260 385 Q220 405 225 430 Q260 415 260 385 Q300 410 295 430 Q265 415 260 385Z" fill="#a9233c"/>
-          <path d="M260 385 Q245 415 225 430 M260 385 Q280 415 295 430" fill="none" stroke="#e4a3a4" stroke-width="3"/>
-        </svg>
+        
+<img
+  src="1797904000791.jpg"
+  alt="A beautiful bouquet of roses and lilies"
+  class="bouquet-photo"
+/>
       </div>
       <div class="signature">With all my love <span>♡</span></div>
       <button class="open-btn" id="openBtn">Open your little letter <span>↗</span></button>
